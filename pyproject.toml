@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tanze"
+version = "0.1.0"
+description = "探赜 tanze — 轻量深研算子：规划→检索→成稿，纯标准库零依赖，内存几十 MB（提炼自 deer-flow 编排思路）"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "tanbopiao" }]
+keywords = ["agent", "deep-research", "llm", "mcp", "research-agent", "yuanshu"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Text Processing :: Indexing",
+]
+
+[project.urls]
+Homepage = "https://gitcode.com/zongyuangen/tanze"
+Repository = "https://github.com/tanbopiao/tanze"
+
+[project.scripts]
+tanze = "tanze.__main__:main"
+tanze-mcp = "tanze.mcp:main"
+
+[tool.setuptools]
+packages = ["tanze"]

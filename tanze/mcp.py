@@ -15,10 +15,7 @@ import json
 import os
 import sys
 
-HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, HERE)
-
-import tanze  # noqa: E402
+from . import core as tanze  # noqa: F401
 
 
 def _load_secrets() -> None:

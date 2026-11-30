@@ -61,3 +61,13 @@ JSON-RPC 2.0 over stdio，工具 `research(question)`，任何 MCP 客户端可�
 ## 许可
 
 MIT。
+
+## 安装（PyPI）
+
+```bash
+pip install tanze          # 算子本体
+pip install tanze          # 含 MCP 入口：tanze-mcp（stdio JSON-RPC 2.0）
+```
+
+命令行：`tanze "研究问题"`（加 `--mem` 输出内存峰值）；MCP 服务：`tanze-mcp`。
+密钥经环境变量 `TANZE_LLM_KEY` / `TANZE_LLM_BASE` / `TANZE_LLM_MODEL` 提供，不落盘。
