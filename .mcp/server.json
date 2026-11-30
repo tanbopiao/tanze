@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tanbopiao/tanze",
+  "title": "Tanze 探赜",
+  "description": "Lightweight deep-research MCP server: plan, search, fetch and synthesize cited reports. Pure stdlib, tens of MB memory.",
+  "version": "0.1.1",
+  "websiteUrl": "https://gitcode.com/zongyuangen/tanze",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "tanze",
+      "version": "0.1.1",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        { "name": "TANZE_LLM_KEY", "description": "OpenAI-compatible API key (required)", "isRequired": true },
+        { "name": "TANZE_LLM_BASE", "description": "OpenAI-compatible API base URL", "isRequired": false },
+        { "name": "TANZE_LLM_MODEL", "description": "Model name", "isRequired": false }
+      ]
+    }
+  ],
+  "repository": { "url": "https://github.com/tanbopiao/tanze", "source": "github" }
+}

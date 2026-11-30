@@ -1,3 +1,4 @@
+<!-- mcp-name: io.github.tanbopiao/tanze -->
 # tanze · 探赜
 
 > 探赜索隐，钩深致远 ——《周易·系辞上》
