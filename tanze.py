@@ -95,9 +95,10 @@ def fetch_text(url: str, limit: int = 4000) -> str:
 def plan(question: str) -> list[str]:
     raw = llm([{"role": "system", "content":
                 "把研究问题拆成 3 个具体的中文搜索查询。要求：每个查询是独立的搜索词组"
-                "（不是完整句子），必须包含具体技术名词或实体，避免「年份+泛词」组合。"
+                "（不是完整句子），必须包含具体技术名词或实体；"
+                "严禁以年份开头（如「2026 年…」），年份一律放查询末尾或省略，避免命中日历类页面。"
                 "只输出 JSON 字符串数组，例如："
-                '["LangGraph CrewAutoHub Agent 框架对比","开源 AI Agent 编排框架 评测","Deep Research 多智能体 实现"]。'},
+                '["LangGraph CrewAI Agent 框架对比","MCP 协议 智能体 标准化","Deep Research 多智能体 实现"]。'},
                {"role": "user", "content": question}], max_tokens=500)
     m = re.search(r"\[.*\]", raw, re.S)
     try:
