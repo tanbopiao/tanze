@@ -4,12 +4,12 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "tanze"
-version = "0.1.1"
+version = "0.1.2"
 description = "探赜 tanze — 轻量深研算子：规划→检索→成稿，纯标准库零依赖，内存几十 MB（提炼自 deer-flow 编排思路）"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
-authors = [{ name = "tanbopiao" }]
+authors = [{ name = "元极恒一 (tanbopiao)" }]
 keywords = ["agent", "deep-research", "llm", "mcp", "research-agent", "yuanshu"]
 classifiers = [
     "Development Status :: 4 - Beta",
@@ -25,7 +25,8 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://gitcode.com/zongyuangen/tanze"
+Homepage = "https://github.com/tanbopiao"
+GitCode = "https://gitcode.com/zongyuangen/tanze"
 Repository = "https://github.com/tanbopiao/tanze"
 
 [project.scripts]
