@@ -1,3 +1,5 @@
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/tanbopiao/tanze)
+
 <!-- mcp-name: io.github.tanbopiao/tanze -->
 # tanze · 探赜
 
