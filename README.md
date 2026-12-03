@@ -1,4 +1,6 @@
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/tanbopiao/tanze)
+[![tanze PickAPlugin](https://pickaplugin.com/badge/tanze.svg)](https://pickaplugin.com/p/tanze)
+
 
 <!-- mcp-name: io.github.tanbopiao/tanze -->
 # tanze · 探赜
