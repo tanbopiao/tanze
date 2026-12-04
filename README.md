@@ -5,6 +5,7 @@
 <!-- mcp-name: io.github.tanbopiao/tanze -->
 # tanze · 探赜
 
+[![中文MCP工具目录](https://tanbopiao.github.io/tanbopiao/badge/mcp-mulu.svg)](https://tanbopiao.github.io/tanbopiao/) [![Chinese MCP Directory](https://tanbopiao.github.io/tanbopiao/badge/mcp-mulu-en.svg)](https://tanbopiao.github.io/tanbopiao/en.html)
 > 探赜索隐，钩深致远 ——《周易·系辞上》
 
 轻量深研算子：把一个公开可查的研究问题，走完「规划 → 检索 → 抓取 → 成稿」，
