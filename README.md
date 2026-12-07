@@ -5,6 +5,8 @@
 <!-- mcp-name: io.github.tanbopiao/tanze -->
 # tanze · 探赜
 
+[中文](README.md) | English
+
 Deep Research orchestration for AI agents — plan, search and synthesize through composable MCP tools. Independently rewritten from deer-flow; full credit to the upstream.
 
 [![中文MCP工具目录](https://tanbopiao.github.io/tanbopiao/badge/mcp-mulu.svg)](https://tanbopiao.github.io/tanbopiao/) [![Chinese MCP Directory](https://tanbopiao.github.io/tanbopiao/badge/mcp-mulu-en.svg)](https://tanbopiao.github.io/tanbopiao/en.html)
