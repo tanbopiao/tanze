@@ -107,6 +107,12 @@ Published on PyPI as `tanze`. For MCP clients (Cline, Cherry Studio, Cursor, etc
 同门：[pialuo](https://github.com/tanbopiao/pialuo)（网页提取） · [wengu](https://github.com/tanbopiao/wengu)（跨会话记忆） · [jiwei](https://github.com/tanbopiao/jiwei)（像素特效） · [constraint-runtime](https://github.com/tanbopiao/constraint-runtime)（约束治理） · [agent-eval-engine](https://github.com/tanbopiao/agent-eval-engine)（可验证评测） · [全部作品](https://github.com/tanbopiao)
 <!-- ECOSYSTEM:END -->
 
+
+<!-- STAR:START -->
+---
+💡 如果这个工具对你有用，欢迎给仓库点个 ⭐，让更多开发者找到它。
+<!-- STAR:END -->
+
 <!-- PORTAL:START (auto portal links, do not remove) -->
 
 ---
