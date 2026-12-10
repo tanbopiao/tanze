@@ -47,7 +47,11 @@ def _http(url: str, data: bytes | None = None, headers: dict | None = None) -> s
 def llm(messages: list[dict], max_tokens: int = 2000) -> str:
     import os
     base = os.environ.get("TANZE_LLM_BASE", LLM_BASE).rstrip("/")
-    key = os.environ["TANZE_LLM_KEY"]
+    key = os.environ.get("TANZE_LLM_KEY")
+    if not key:
+        raise RuntimeError(
+            "未设置 TANZE_LLM_KEY 环境变量。请先：export TANZE_LLM_KEY=<你的 LLM API Key>"
+            "（可选：TANZE_LLM_BASE 指定接口地址、TANZE_LLM_MODEL 指定模型）")
     model = os.environ.get("TANZE_LLM_MODEL", LLM_MODEL)
     body = json.dumps({"model": model, "messages": messages, "max_tokens": max_tokens,
                        "temperature": 0.3}).encode()

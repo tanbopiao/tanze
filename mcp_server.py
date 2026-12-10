@@ -70,7 +70,7 @@ def handle(req: dict) -> dict | None:
         return {"jsonrpc": "2.0", "id": rid, "result": {
             "protocolVersion": "2024-11-05",
             "capabilities": {"tools": {}},
-            "serverInfo": {"name": "tanze", "version": "0.1.0"}}}
+            "serverInfo": {"name": "tanze", "version": tanze.__version__}}}
     if method == "tools/list":
         return {"jsonrpc": "2.0", "id": rid, "result": {
             "tools": [{"name": n, "description": m["desc"], "inputSchema": m["schema"]}
@@ -78,13 +78,23 @@ def handle(req: dict) -> dict | None:
     if method == "tools/call":
         params = req.get("params") or {}
         name = params.get("name")
+        # MCP 规范字段为 params.arguments；兼容历史 params.args
+        args = params.get("arguments") or params.get("args") or {}
+        is_error = False
         try:
-            out = DISPATCH[name](params.get("args") or {})
-            text = out.get("report") if out.get("ok") else json.dumps(out, ensure_ascii=False)
+            out = DISPATCH[name](args)
+            if out.get("ok"):
+                text = out.get("report") or json.dumps(out, ensure_ascii=False)
+            else:
+                text = json.dumps(out, ensure_ascii=False)
+                is_error = True
         except Exception as exc:  # 工具内异常转文本，不中断服务
             text = f"research failed: {exc}"
-        return {"jsonrpc": "2.0", "id": rid, "result": {
-            "content": [{"type": "text", "text": text}]}}
+            is_error = True
+        result = {"content": [{"type": "text", "text": text}]}
+        if is_error:
+            result["isError"] = True
+        return {"jsonrpc": "2.0", "id": rid, "result": result}
     if method == "notifications/initialized":
         return None
     if rid is not None:

@@ -3,13 +3,13 @@
   "name": "io.github.tanbopiao/tanze",
   "title": "Tanze 探赜",
   "description": "Lightweight deep-research MCP: plan, search, fetch, synthesize cited reports. Pure stdlib.",
-  "version": "0.1.1",
+  "version": "0.1.3",
   "websiteUrl": "https://gitcode.com/zongyuangen/tanze",
   "packages": [
     {
       "registryType": "pypi",
       "identifier": "tanze",
-      "version": "0.1.1",
+      "version": "0.1.3",
       "transport": {
         "type": "stdio"
       },

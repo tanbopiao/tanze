@@ -36,6 +36,15 @@ deer-flow 完整形态需要 FastAPI 网关、Next.js 前端、Redis、无头浏
 **复刻哲学**：功能可以复刻、架构可以复刻、逻辑可以复刻——代码算子由自己生成完善，
 达到同样的功能与能力，而资源占用降低一个数量级。
 
+## 安装
+
+```bash
+pip install tanze          # 算子本体 + MCP 入口 tanze-mcp（stdio JSON-RPC 2.0）
+```
+
+命令行：`tanze "研究问题"`（加 `--mem` 输出内存峰值）；MCP 服务：`tanze-mcp`。
+密钥经环境变量 `TANZE_LLM_KEY` / `TANZE_LLM_BASE` / `TANZE_LLM_MODEL` 提供，不落盘。
+
 ## 用法
 
 ```bash
@@ -49,7 +58,7 @@ python3 tanze.py --mem "研究问题"
 ### MCP stdio 服务
 
 ```bash
-python3 mcp_server.py
+tanze-mcp                  # pip 安装后直接启动
 ```
 
 JSON-RPC 2.0 over stdio，工具 `research(question)`，任何 MCP 客户端可接。
@@ -71,16 +80,6 @@ JSON-RPC 2.0 over stdio，工具 `research(question)`，任何 MCP 客户端可�
 ## 许可
 
 MIT。
-
-## 安装（PyPI）
-
-```bash
-pip install tanze          # 算子本体
-pip install tanze          # 含 MCP 入口：tanze-mcp（stdio JSON-RPC 2.0）
-```
-
-命令行：`tanze "研究问题"`（加 `--mem` 输出内存峰值）；MCP 服务：`tanze-mcp`。
-密钥经环境变量 `TANZE_LLM_KEY` / `TANZE_LLM_BASE` / `TANZE_LLM_MODEL` 提供，不落盘。
 
 ## MCP Client Configuration
 

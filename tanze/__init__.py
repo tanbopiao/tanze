@@ -16,4 +16,4 @@ from .core import (  # noqa: F401
     search,
 )
 
-__version__ = "0.1.1"
+__version__ = "0.1.3"
